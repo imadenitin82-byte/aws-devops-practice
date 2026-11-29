@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCS - Tata Consultancy Services</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #123b75;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background: linear-gradient(120deg, #123b75, #0878bd);
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            padding: 13px 25px;
+            border: none;
+            border-radius: 5px;
+            background: white;
+            color: #123b75;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .about {
+            padding: 55px 10%;
+            text-align: center;
+        }
+
+        .about h2 {
+            margin-bottom: 18px;
+            color: #123b75;
+        }
+
+        .services {
+            padding: 40px 8%;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000012;
+        }
+
+        .card h3 {
+            color: #0878bd;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #123b75;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                gap: 15px;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 12px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>TCS</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Tata Consultancy Services</h2>
+        <p>Building a brighter future through technology and innovation.</p>
+        <button onclick="alert('Welcome to TCS!')">Explore More</button>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About TCS</h2>
+        <p>
+            Tata Consultancy Services is a global IT services,
+            consulting and business solutions organization.
+            TCS helps businesses transform through technology.
+        </p>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Cloud Computing</h3>
+                <p>Cloud infrastructure and scalable solutions.</p>
+            </div>
+
+            <div class="card">
+                <h3>DevOps</h3>
+                <p>Automation, CI/CD and application delivery.</p>
+            </div>
+
+            <div class="card">
+                <h3>IT Consulting</h3>
+                <p>Technology consulting and digital transformation.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 TCS Demo Website | AWS DevOps Practice</p>
+    </footer>
+
+</body>
+</html>
